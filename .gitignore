@@ -1,0 +1,6 @@
+# Outputs and raw API caches hold data about real people - never commit them.
+star_map_out/
+*_out/
+*.cache.json
+raw*.json
+__pycache__/
